@@ -1,0 +1,7 @@
+# .gitignore
+data_raw/
+data_clean/
+__pycache__/
+.ipynb_checkpoints/
+venv/
+*.pyc
